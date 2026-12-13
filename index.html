@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Camisa Masters — Destaque-se sem tentar</title>
+  <meta name="description" content="Camisetas oversized premium em quatro cores. Destaque-se sem tentar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="stage" id="inicio">
+    <section class="hero" id="hero" aria-label="Produto em destaque">
+      <header class="topbar">
+        <a class="logo" href="#inicio" aria-label="Camisa Masters">
+          <span class="logo-mark" aria-hidden="true">CM</span>
+          <span>CAMISA<br>MASTERS</span>
+        </a>
+
+        <nav class="pill-nav" aria-label="Navegação principal">
+          <a class="pill active" href="#inicio">Camiseta Oversized</a>
+          <a class="pill" href="#colecao">Todos os produtos</a>
+          <a class="pill" href="#sobre">Sobre nós</a>
+          <a class="pill" href="#contato">Contato</a>
+        </nav>
+
+        <div class="top-actions">
+          <button class="icon-button" id="searchButton" type="button" aria-label="Buscar">⌕</button>
+          <button class="icon-button cart-button" id="cartButton" type="button" aria-label="Abrir sacola">
+            🛍<span class="cart-count" id="cartCount">0</span>
+          </button>
+          <button class="menu-button" id="menuButton" type="button" aria-label="Abrir menu" aria-expanded="false">
+            <span></span><span></span>
+          </button>
+        </div>
+      </header>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="arrows" aria-label="Trocar cor">
+            <button type="button" id="prevColor" aria-label="Cor anterior">‹</button>
+            <button type="button" id="nextColor" aria-label="Próxima cor">›</button>
+          </div>
+
+          <h1>Destaque-se<br>sem tentar</h1>
+          <p class="hero-text">
+            Não é só vestir uma camiseta. É sair de casa confiante,
+            confortável e com presença, sem esforço. Algodão premium,
+            caimento oversized e cores que falam por você.
+          </p>
+          <a class="look-button" href="#colecao">Ver o look <span aria-hidden="true">→</span></a>
+
+          <div class="socials" aria-label="Redes sociais">
+            <a href="#contato" aria-label="Instagram">◎</a>
+            <a href="#contato" aria-label="Facebook">f</a>
+            <a href="#contato" aria-label="Behance">Be</a>
+          </div>
+        </div>
+
+        <div class="product-stage" id="productStage">
+          <img class="product-image active" src="camisa-laranja.jpg" alt="Camiseta oversized laranja" data-variant="0">
+          <img class="product-image" src="camisa-preta.jpg" alt="Camiseta oversized preta" data-variant="1">
+          <img class="product-image" src="camisa-branca.jpg" alt="Camiseta oversized branca" data-variant="2">
+          <img class="product-image" src="camisa-vermelha.jpg" alt="Camiseta oversized vermelha" data-variant="3">
+          <p class="product-caption">Confiança,<br>vestida em algodão.</p>
+        </div>
+
+        <aside class="buy-panel" aria-label="Comprar camiseta">
+          <p class="price" id="price">R$ 89,90</p>
+          <p class="old-price" id="oldPrice">R$ 129,90</p>
+
+          <p class="panel-label">Escolha sua cor: <strong id="colorName">Laranja</strong></p>
+          <div class="swatches" id="swatches" role="radiogroup" aria-label="Cores disponíveis"></div>
+
+          <p class="panel-label">Escolha seu tamanho</p>
+          <div class="sizes" id="sizes" role="radiogroup" aria-label="Tamanhos disponíveis">
+            <button type="button" class="size active" data-size="P" role="radio" aria-checked="true">P</button>
+            <button type="button" class="size" data-size="M" role="radio" aria-checked="false">M</button>
+            <button type="button" class="size" data-size="G" role="radio" aria-checked="false">G</button>
+            <button type="button" class="size" data-size="GG" role="radio" aria-checked="false">GG</button>
+          </div>
+
+          <button class="add-button" id="addToCart" type="button">Adicionar à sacola</button>
+          <p class="shipping-note">Frete grátis acima de R$ 149 · Troca fácil em 30 dias</p>
+
+          <button class="next-thumb" id="nextThumb" type="button" aria-label="Ver próxima cor">
+            <img id="nextThumbImage" src="camisa-preta.jpg" alt="">
+            <span>Próxima cor →</span>
+          </button>
+        </aside>
+      </div>
+
+      <div class="dots" id="dots" aria-label="Indicadores de cor"></div>
+    </section>
+  </main>
+
+  <section class="section collection" id="colecao">
+    <div class="section-head">
+      <p class="eyebrow">Coleção</p>
+      <h2>Quatro cores, uma presença</h2>
+      <p>Toque numa cor para ver a camiseta no destaque, do mesmo jeito que no vídeo.</p>
+    </div>
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+
+  <section class="section benefits" aria-label="Benefícios">
+    <article>
+      <span aria-hidden="true">🧵</span>
+      <h3>Algodão premium</h3>
+      <p>Malha encorpada, toque macio e gola que não deforma.</p>
+    </article>
+    <article>
+      <span aria-hidden="true">🚚</span>
+      <h3>Envio rápido</h3>
+      <p>Postagem em até 24h úteis e frete grátis acima de R$ 149.</p>
+    </article>
+    <article>
+      <span aria-hidden="true">↩️</span>
+      <h3>Troca fácil</h3>
+      <p>Não serviu ou não combinou? Troque em até 30 dias.</p>
+    </article>
+    <article>
+      <span aria-hidden="true">🔒</span>
+      <h3>Compra segura</h3>
+      <p>Pix, cartão ou boleto, com pagamento protegido.</p>
+    </article>
+  </section>
+
+  <section class="section about" id="sobre">
+    <div>
+      <p class="eyebrow">Sobre nós</p>
+      <h2>Feita pra quem não precisa forçar estilo</h2>
+    </div>
+    <p>
+      A Camisa Masters nasceu da ideia de que uma camiseta bem feita muda o
+      dia inteiro. Modelagem oversized pensada no corpo brasileiro, tecido
+      que respira e cores escolhidas a dedo — do laranja vibrante ao preto
+      absoluto. Sem estampa gritando, sem logo gigante: só presença.
+    </p>
+  </section>
+
+  <section class="section testimonials" aria-label="Depoimentos">
+    <div class="section-head">
+      <p class="eyebrow">Quem já veste</p>
+      <h2>Confiança que se veste</h2>
+    </div>
+    <div class="testimonial-grid">
+      <blockquote>
+        <p>“A laranja virou minha camiseta oficial. O tecido é outro nível.”</p>
+        <cite>— Rafael M., Fortaleza</cite>
+      </blockquote>
+      <blockquote>
+        <p>“Comprei a preta e voltei pra pegar a branca. Caimento perfeito.”</p>
+        <cite>— Juliana S., Recife</cite>
+      </blockquote>
+      <blockquote>
+        <p>“A vermelha chama atenção sem eu precisar falar nada.”</p>
+        <cite>— Diego A., São Paulo</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="section contact" id="contato">
+    <p class="eyebrow">Contato</p>
+    <h2>Receba as novidades</h2>
+    <p>Cores novas, reposições e cupons — direto no seu e-mail, sem spam.</p>
+    <form class="newsletter" id="newsletterForm">
+      <label class="sr-only" for="newsletterEmail">Seu e-mail</label>
+      <input id="newsletterEmail" type="email" placeholder="seu@email.com" required>
+      <button type="submit">Quero receber</button>
+    </form>
+    <p class="form-feedback" id="newsletterFeedback" role="status"></p>
+  </section>
+
+  <footer>
+    <span>CAMISA MASTERS</span>
+    <span>© <span id="year"></span> · Destaque-se sem tentar</span>
+  </footer>
+
+  <div class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-backdrop" id="cartBackdrop"></div>
+    <aside class="cart-panel" aria-label="Sacola de compras">
+      <header>
+        <h2>Sua sacola</h2>
+        <button type="button" id="closeCart" aria-label="Fechar sacola">×</button>
+      </header>
+      <div class="cart-items" id="cartItems">
+        <p class="empty-cart">Sua sacola está vazia.</p>
+      </div>
+      <footer class="cart-footer">
+        <p>Total <strong id="cartTotal">R$ 0,00</strong></p>
+        <button type="button" id="checkoutButton">Finalizar compra</button>
+        <p class="form-feedback" id="checkoutFeedback" role="status"></p>
+      </footer>
+    </aside>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
