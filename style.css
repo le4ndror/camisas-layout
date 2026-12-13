@@ -221,6 +221,19 @@ h1 {
   min-height: 440px;
 }
 
+.product-stage::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 34px;
+  width: min(62%, 430px);
+  height: 42px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, rgba(0,0,0,.42), transparent 68%);
+  transform: translateX(-50%);
+  filter: blur(6px);
+}
+
 .product-image {
   position: absolute;
   inset: 0;
@@ -354,8 +367,7 @@ h1 {
 .next-thumb:hover { transform: translateY(-3px); }
 .next-thumb img {
   width: 52px; height: 64px;
-  object-fit: cover;
-  object-position: center 24%;
+  object-fit: contain;
   border-radius: 12px;
 }
 

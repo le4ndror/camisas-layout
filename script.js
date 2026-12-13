@@ -2,6 +2,7 @@ const variants = [
   {
     name: "Laranja",
     image: "camisa-laranja.jpg",
+    cutout: "camisa-laranja.webp",
     swatch: "#ff7a00",
     price: 89.9,
     oldPrice: 129.9,
@@ -21,6 +22,7 @@ const variants = [
   {
     name: "Preta",
     image: "camisa-preta.jpg",
+    cutout: "camisa-preta.webp",
     swatch: "#17191c",
     price: 89.9,
     oldPrice: 129.9,
@@ -40,6 +42,7 @@ const variants = [
   {
     name: "Branca",
     image: "camisa-branca.jpg",
+    cutout: "camisa-branca.webp",
     swatch: "#f3ede8",
     price: 84.9,
     oldPrice: 119.9,
@@ -59,6 +62,7 @@ const variants = [
   {
     name: "Vermelha",
     image: "camisa-vermelha.jpg",
+    cutout: "camisa-vermelha.webp",
     swatch: "#c81e2b",
     price: 94.9,
     oldPrice: 139.9,
@@ -127,7 +131,7 @@ function applyVariant(index, direction = 1) {
   colorName.textContent = variant.name;
   price.textContent = money(variant.price);
   oldPrice.textContent = money(variant.oldPrice);
-  nextThumbImage.src = variants[(current + 1) % variants.length].image;
+  nextThumbImage.src = variants[(current + 1) % variants.length].cutout;
 
   [...swatches.children].forEach((button, i) => {
     button.classList.toggle("active", i === current);
@@ -279,7 +283,7 @@ function closeCart() {
 
 document.getElementById("addToCart").addEventListener("click", () => {
   const variant = variants[current];
-  cart.push({ ...variant, size: selectedSize });
+  cart.push({ ...variant, image: variant.cutout, size: selectedSize });
   renderCart();
   showToast(`Camiseta ${variant.name} (${selectedSize}) adicionada à sacola.`);
   openCart();
